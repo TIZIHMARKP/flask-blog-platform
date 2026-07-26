@@ -1,11 +1,19 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BlogPlatform</title>
-</head>
-<body>
-    <h1>Hello, Welcome to BlogPlatform</h1>
-</body>
-</html>
+{% extends "base.html" %}
+
+{% block title %} Home BlogPlatform {% endblock %}
+
+{% block content %}
+    <div class="home-container">
+        <h1>WELCOME TO BLOGPLATFORM</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis, vitae.</p>
+
+        <div class="banner">
+            <img src="{{ url_for('static', filename='')}}" alt="">
+        </div>
+
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam, voluptas?</p>
+    </div>
+
+{% endblock %}
+
+
