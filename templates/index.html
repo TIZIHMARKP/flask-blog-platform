@@ -3,16 +3,20 @@
 {% block title %} Home BlogPlatform {% endblock %}
 
 {% block content %}
-    <div class="home-container">
-        <h1>WELCOME TO BLOGPLATFORM</h1>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis, vitae.</p>
 
-        <div class="banner">
-            <img src="{{ url_for('static', filename='')}}" alt="">
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome To BlogPlatform</h1>
+            <p>Your space for ideas, stories and insights.</p>
+            <a href="/blog" class="btn">Explore Blog</a>
+
+            <!-- <div class="banner">
+                <img src="{{ url_for('static', filename='img/codeBG.jpg')}}" alt="Blog banner" class="banner-image">
+            </div> -->
+
+            <!-- <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam, voluptas?</p> -->
         </div>
-
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam, voluptas?</p>
-    </div>
+    </section>
 
 {% endblock %}
 
