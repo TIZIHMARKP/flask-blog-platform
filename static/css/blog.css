@@ -333,7 +333,7 @@ footer p {
 
     font-weight: 600;
     text-decoration: none;
-    
+
     border-radius: 30px;
 
     transition: all 0.3s ease;
@@ -413,3 +413,55 @@ footer p {
     background-color: #222;
     color: #fff;
 }
+
+/* ======== search page====== */
+.search-page{
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem 0;
+}
+
+.search-page form{
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+    
+}
+
+.search-page input{
+    flex: 1;
+    padding: 0.5rem;
+    border: 1px solid #ccc
+
+}
+
+.search-page button{
+    padding: 0.5rem 1.5rem;
+    background: #222;
+
+    color: #fff;
+    border: none;
+    cursor: pointer;
+
+}
+
+.search-page a{
+    color: #222;
+    text-decoration: none;
+
+}
+
+.search-page a:hover {
+    text-decoration: underline;
+
+}
+
+.search-page hr {
+    margin: 1rem 0;
+    border: none;
+
+    border-top: 1px solid #eee;
+
+    
+}
+
