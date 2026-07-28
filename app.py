@@ -9,6 +9,11 @@ app.register_blueprint(blog_bp)
 def index():
     return render_template('index.html')
 
+@app.errorhandler(404)
+def page404(e):
+    return render_template('404.html')
+
+
 if __name__ == "__main__":
     app.run(host='0.0.0.0', port=8082, debug=True)
 

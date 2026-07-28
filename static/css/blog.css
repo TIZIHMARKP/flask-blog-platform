@@ -305,3 +305,40 @@ footer p {
     padding: 3rem 0;
 }
 
+/* ==========  Blog Page =============*/
+.error-page{
+    text-align: center;
+    padding: 4rem 2rem;
+}
+.error-page h1 {
+    font-size: 3rem;
+    color: #111;
+}
+
+.error-page p {
+    font-size: 1.2rem;
+    color: #666;
+}
+
+.btn-error{
+    display: inline-block;
+    background-color: #000;
+    /* color: #222; */
+    color: #fff;
+    padding: 0.8rem 2.5rem;
+    font-size: 1.1rem;
+
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 30px;
+
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.btn-error:hover{
+    /* background-color: transparent; */
+    color: #fff;
+    /* border-color: #fff; */
+    transform: scale(1.05);
+}
