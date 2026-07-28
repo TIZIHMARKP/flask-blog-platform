@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block title %} {{ category }} {% endblock %}
+
+{% block content %}
+    <section class="blog-grid">
+        <h1 class="page-title">Category: {{ category }}</h1>
+
+        {% if posts %}
+        <div class="blog-grid">
+            {% for post in posts %}
+                <article class="post-card">
+                    <h2 class="post-title">
+                        <a href="/post/{{ post.id }}">{{ post.title }}</a>
+                    </h2>
+                    <div class="post-data">
+                        <span class="post-category">{{ post.category }}</span>
+                        <span class="post-date">{{ post.date }}</span>
+                    </div>
+                    <p class="post-text">{{ post.summary }}</p>
+                    <a href="/post/{{ post.id }}" class="read-more">Read More</a>
+                    
+                </article>
+            {% endfor %}
+        </div>
+    {% else %}
+    <p class="no-posts">No posts found in this category</p>
+    {% endif %}
+
+    </section>
+{% endblock %}

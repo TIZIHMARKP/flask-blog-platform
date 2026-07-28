@@ -24,6 +24,5 @@ def category_posts(category_name):
 
     category_title = category_name.title()
 
-    return render_template('category.html', post=filtered_posts, category = category_title)
+    return render_template('category.html', posts=filtered_posts, category = category_title)
 
- 
