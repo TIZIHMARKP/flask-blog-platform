@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+
+{% block title %} Search {% endblock %}
+
+{% block content %}
+    <section class="search-page">
+        <h1>Search Posts</h1>
+
+        <form action="/search" method="GET">
+            <input type="text" name="q" placeholder="Enter category...." value="{{ query }}">
+            <button type="submit">Search</button>
+        </form>
+
+        {% if query %}
+            <p>Displaying results of: <strong>{{ query }}</strong></p>
+
+            {% if results %}
+                <p>{{ results|length }} post found</p>
+                {% for post in results %}
+                    <div>
+                        <h3><a href="/blog/post/{{ post.id }}">{{ post.title }}</a></h3>
+                        <p>{{ post.summary }}</p>
+                        <small>{{ post.category}} | {{post.date}}</small>
+                        <hr>
+                    </div>
+                {% endfor %}
+            {% else %}
+                    <p>No posts found for {{query}}</p>
+            {% endif %}
+
+        {% else %}
+            <p>Enter a search category above</p>
+
+        {% endif %}
+
+    </section>
+
+{% endblock %}
