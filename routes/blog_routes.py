@@ -27,4 +27,18 @@ def category_posts(category_name):
     return render_template('category.html', posts=filtered_posts, category = category_title)
 
 
+@blog_bp.route('/post/<int:post_id>')
+def post_detail(post_id):
+
+    post = None
+    for p in posts:
+        if p['id'] == post_id:
+            post = p
+            break
+
+    if post is None:
+        abort(404, description=f"Post with ID {post_id} not found")
+
+    return render_template('post.html', post=post)
+
 
