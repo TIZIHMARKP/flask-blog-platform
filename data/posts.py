@@ -35,7 +35,7 @@ posts = [
         "id": 5,
         "title": "Building REST APIs with Flask",
         "category": "Tech",
-        "summary": "A step-by-step guide to creating RESTful APIs using Flask and JSON.",
+        "summary": "A step by step guide to creating RESTful APIs using Flask and JSON.",
         "content": "APIs are the backbone of modern web applications...",
         "date": "2026-07-28"
     },
