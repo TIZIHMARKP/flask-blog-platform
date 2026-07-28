@@ -214,6 +214,7 @@ footer p {
     font-weight: 700;
     margin-bottom: 2rem;
     color: #111;
+
     border-bottom: 2px solid #eee;
     padding-bottom: 0.5rem;
 }
@@ -287,9 +288,11 @@ footer p {
 
 .read-more {
     color: #222;
+
     text-decoration: none;
     font-weight: 600;
     font-size: 0.95rem;
+
     transition: color 0.2s;
 }
 
@@ -330,6 +333,7 @@ footer p {
 
     font-weight: 600;
     text-decoration: none;
+    
     border-radius: 30px;
 
     transition: all 0.3s ease;
@@ -341,4 +345,71 @@ footer p {
     color: #fff;
     /* border-color: #fff; */
     transform: scale(1.05);
+}
+
+/* ========== Post Page ==================== */
+.post-detail {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 2rem 0;
+}
+
+.post-header {
+    margin-bottom: 2rem;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 1rem;
+}
+
+.post-title-full {
+    font-size: 2.8rem;
+    font-weight: 700;
+
+    color: #111;
+    margin-bottom: 0.5rem;
+
+    line-height: 1.2;
+}
+
+.post-data-full {
+    display: flex;
+    gap: 1.5rem;
+    font-size: 0.95rem;
+    color: #777;
+}
+
+.post-content {
+    font-size: 1.1rem;
+    line-height: 1.8;
+
+    color: #333;
+    margin-bottom: 2rem;
+}
+
+.post-content p {
+    margin-bottom: 1.2rem;
+}
+
+.postNavigate {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #eee;
+}
+
+.btn-back {
+    display: inline-block;
+    color: #222;
+    text-decoration: none;
+
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+
+    border: 1px solid #222;
+    border-radius: 4px;
+
+    transition: all 0.3s ease;
+}
+
+.btn-back:hover {
+    background-color: #222;
+    color: #fff;
 }
