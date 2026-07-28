@@ -12,14 +12,14 @@
                     <article class="post-card">
 
                         <h2 class="post-title">
-                            <a href="/post/{{ post.id }}">{{ post.title }}</a>
+                            <a href="/blog/post/{{ post.id }}">{{ post.title }}</a>
                         </h2>
                         <div class="post-data">
                             <span class="post-category">{{ post.category }}</span>
                             <span class="post-date">{{ post.date }}</span>
                         </div>
                         <p class="post-text">{{ post.summary }}</p>
-                        <a href="/post/{{ post.id }}" class="read-more">Read More</a>
+                        <a href="/blog/post/{{ post.id }}" class="read-more">Read More</a>
 
                     </article>
                 {% endfor %}

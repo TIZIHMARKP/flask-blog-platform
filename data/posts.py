@@ -11,6 +11,7 @@ posts = [
         "id": 2,
         "title": "10 Tips for Better Blog Writing",
         "category": "Lifestyle",
+        
         "summary": "Improve your writing skills with these practical tips for engaging content.",
         "content": "Writing a blog post is more than just putting words on a page...",
         "date": "2026-07-22"
@@ -35,6 +36,7 @@ posts = [
         "id": 5,
         "title": "Building REST APIs with Flask",
         "category": "Tech",
+
         "summary": "A step by step guide to creating RESTful APIs using Flask and JSON.",
         "content": "APIs are the backbone of modern web applications...",
         "date": "2026-07-28"
@@ -83,6 +85,7 @@ posts = [
         "id": 11,
         "title": "State Management in React Native with Redux",
         "category": "reactNative",
+
         "summary": "Learn how to manage complex state in your React Native apps using Redux Toolkit.",
         "content": "State management is one of the most important aspects of building scalable React Native applications. Redux provides a predictable state container that helps you manage global state...",
         "date": "2026-08-03"
@@ -91,6 +94,7 @@ posts = [
         "id": 12,
         "title": "SpringBoot REST API Error Handling",
         "category": "springBoot",
+
         "summary": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt.",
         "content": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat...",
         "date": "2026-08-04"
