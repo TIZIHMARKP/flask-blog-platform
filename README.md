@@ -40,6 +40,31 @@ The project is organise into several folders to keep the code clean and understa
 **templates/**  
 This folder contains all the HTML files used for rendering all the pages. The `base.html` file is the main layout template which other pages extend. Other templates which are present include the home page, blog listing, category view, post detail, search page, and a custom 404 error page for handling errors
 
+**static/** 
+This folder holds all the static assets. Inside `static/css/` you will find the main stylesheet which provides the styling present in the application. The `static/images/` folder contains the banner image displayed on the home page
+
+**routes/**  
+This folder contains the blue print files that handle different parts of the application. The main routes handle the home page,  the blog routes handle listing posts, filtering by category, and displaying individual posts, while the search routes manage the search functionality
+
+**data/**  
+This folder stores the posts data in a Python list with each post having an id, title, category, summary, content, and date. This acts as a simple database which has been used for the purpose of this project
+
+## Screenshots
+
+Here are some screenshots of the application in Development:
+
+![Home Page Dev](screenshots/1-homePageDev.png)
+
+![Blog Listing Page](screenshots/2-blogPage.png)
+
+![Category Filter Page](screenshots/3-categoryPage.png)
+
+![Post Details Page](screenshots/4-postDetails.png)
+
+![Search Page](screenshots/5-searchPage.png)
+
+![Completed Project](screenshots/6-finalLogic.png)
+
 
 
 
