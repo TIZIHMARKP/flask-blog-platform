@@ -66,5 +66,41 @@ Here are some screenshots of the application in Development:
 ![Completed Project](screenshots/6-finalLogic.png)
 
 
+## Git Branching Strategy
 
+This project was built using a feature/branch workflow. Each feature was developed in its own branch and later merged into the develop and main branch. The branches used include:
+
+- `feature/base-template` - project init and base layout, home page styling
+- `feature/blogDisplay` - blog Display with post cards
+- `feature/categoryFilter` - category based filtering
+- `feature/postDetails` - individual post pages
+- `feature/search` - search functionality
+- `Develop` - Each of the above branches merge into the develop branch
+- `main` - Main branch which contains final work done 
+
+## What I Learned
+
+Building this project helped to increase my understanding of Flask routing, Jinja2 templating, blueprint organization, and handling dynamic content. I also practiced using Git branches.
+
+## Future Improvements
+
+There are several ways I plan to extend this project in the future
+
+- Adding a database like SQLite or PostgreSQL to store posts
+- Implement user authentication for creating and editing posts
+- Add comments or likes on individual posts
+- Create an admin dashboard for managing content
+- Deploy the application to a platform like Render
+
+
+## Acknowledgments
+This project was completed as part of a learning assignment to practice Flask backend development
+
+## License
+This project is open source and available for anyone to use or modify
+This project is open for contribution from anyone
+
+---
+Tizih Mark-PrinceWill || Tizih Mark-Prince || Mark-Prince || Tizih Mark Marko || PrinceWill
+`Last Update: 30/07/2026`
 
